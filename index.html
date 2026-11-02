@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fashion Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top navigation bar: logo, search box, cart button -->
+  <header class="navbar">
+    <a href="#" class="logo">🛍️ Fashion Hub</a>
+    <input id="search" class="search" type="search" placeholder="Search products...">
+    <button id="cartBtn" class="cart-btn">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <!-- Big welcome banner -->
+  <section class="hero">
+    <h1>Everything you need, in one place</h1>
+    <p>Quality products at friendly prices.</p>
+  </section>
+
+  <main class="container">
+    <!-- Category buttons (filled in by app.js) and sort menu -->
+    <div class="toolbar">
+      <div id="categories" class="categories"></div>
+      <select id="sort" aria-label="Sort products">
+        <option value="default">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="rating">Top Rated</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+    </div>
+    <p id="resultInfo" class="result-info"></p>
+
+    <!-- Product cards are placed here by app.js -->
+    <div id="products" class="grid"></div>
+  </main>
+
+  <!-- Shopping cart panel that slides in from the right -->
+  <div id="overlay" class="overlay"></div>
+  <aside id="cart" class="cart" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h2>Your Cart</h2>
+      <button id="closeCart" class="icon-btn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-foot">
+      <div class="total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+      <button id="checkout" class="btn">Checkout (payments coming soon)</button>
+    </div>
+  </aside>
+
+  <footer>© 2026 Fashion Hub. All rights reserved.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
